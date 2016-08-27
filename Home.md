@@ -6,3 +6,4 @@ Whats coming in v 1.0.2?
 - completion handler to shake animation in UIViewExtensions
 - add UI extension examples to README
 - add extension to array to get duplicated values in an array
+- check mutating function names
