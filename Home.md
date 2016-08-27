@@ -7,3 +7,4 @@ Whats coming in v 1.0.2?
 - add UI extension examples to README
 - add extension to array to get duplicated values in an array
 - re-check mutating function names
+- add week to isInCurrent method in DateExtensions
