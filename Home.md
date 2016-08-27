@@ -9,3 +9,4 @@ Whats coming in v 1.0.2?
 - re-check mutating function names
 - add week to isInCurrent method in DateExtensions
 - better conversion from int to time string
+- add new init to Date to create date from string
