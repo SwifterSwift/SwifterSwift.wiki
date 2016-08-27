@@ -5,3 +5,4 @@ Whats coming in v 1.0.2?
 - more methods to string and character to handle unicode
 - completion handler to shake animation in UIViewExtensions
 - add UI extension examples to README
+- add extension to array to get duplicated values in an array
