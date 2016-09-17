@@ -7,3 +7,4 @@ Whats coming in future releases
 - re-check mutating method names
 - better conversion from int to time string
 - add new init to Date to create date from string
+- add blurred function to imageView
