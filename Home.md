@@ -8,3 +8,4 @@ Whats coming in future releases
 - better conversion from int to time string
 - add new init to Date to create date from string
 - add blurred function to imageView
+- add trimmed text to uitextfield
