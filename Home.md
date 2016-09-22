@@ -5,7 +5,8 @@ Whats coming in future releases
 - completion handler to shake animation in UIViewExtensions
 - add extension to array to get only duplicated values from an array
 - re-check mutating method names
-- better conversion from int to time string
-- add new init to Date to create date from string
-- add blurred function to imageView
-- add trimmed text to uitextfield
+- better conversion from Int to TimeString
+- add new init to Date to create date from String
+- add blurred function to UIImageView
+- add trimmed text to UITextField
+- make navigation bar and tab bar transparent
