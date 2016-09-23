@@ -10,4 +10,5 @@ Whats coming in future releases
 - add blurred function to UIImageView
 - add trimmed text to UITextField
 - make navigation bar and tab bar transparent
-- add shadow to UILabel
+- add shadow to UIView
+- add shadow to UILabel based on font size
