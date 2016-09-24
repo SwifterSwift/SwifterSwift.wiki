@@ -12,3 +12,6 @@ UINavigationControllerExtensions:
 
 UINavigationBarExtensions:
  - **makeTransparent(withTint: UIColor)**: Make navigation controller's navigation bar transparent
+
+UITextFieldExtensions:
+ - **trimmedText**: Return text with no spaces or new lines in beginning and end
