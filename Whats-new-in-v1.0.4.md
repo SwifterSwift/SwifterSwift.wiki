@@ -21,3 +21,7 @@ UIViewExtensions:
 
 UIImageExtensions:
 - **filled(withColor)**: Return image filled with color
+
+DateExtensions:
+- **nearestFiveMinutes**: Return nearest five minutes to date
+- **nearestTenMinutes**: Return nearest ten minutes to date
