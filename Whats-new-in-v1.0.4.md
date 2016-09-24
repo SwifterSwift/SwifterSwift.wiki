@@ -25,3 +25,6 @@ UIImageExtensions:
 DateExtensions:
 - **nearestFiveMinutes**: Return nearest five minutes to date
 - **nearestTenMinutes**: Return nearest ten minutes to date
+
+UIViewExtensions:
+ - **shake**: Completion handler added to shake function
