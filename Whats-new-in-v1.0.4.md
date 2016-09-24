@@ -15,3 +15,9 @@ UINavigationBarExtensions:
 
 UITextFieldExtensions:
  - **trimmedText**: Return text with no spaces or new lines in beginning and end
+
+UIViewExtensions:
+ - **addShadow(ofColor, radius, offset, opacity)**: /// Add shadow to view
+
+UIImageExtensions:
+- **filled(withColor)**: Return image filled with color
