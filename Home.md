@@ -6,3 +6,5 @@ Whats coming in future releases
 - add new init to Date to create date from String
 - make tab bar transparent
 - add shadow to UILabel based on font size
+- add textfield properties in UISearchBar
+- add search icon variable in UITextField
