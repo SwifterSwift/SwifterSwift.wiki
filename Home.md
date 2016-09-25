@@ -8,3 +8,4 @@ Whats coming in future releases
 - add shadow to UILabel based on font size
 - add textfield properties in UISearchBar
 - add search icon variable in UITextField
+- change text alignment in a UITextField
