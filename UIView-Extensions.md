@@ -1,4 +1,4 @@
-# UIView extensions
+## UIView extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
