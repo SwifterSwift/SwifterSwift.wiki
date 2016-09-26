@@ -1,7 +1,10 @@
-[Home](./home)
-[Whats New](./whats-new)
+# General
+
+- [Home](./home)
+- [Whats New](./whats-new)
 
 # List Of All Extensions
+
 - [x] [Array extensions](./array-extensions)
 - [x] [Character extensions](./character-extensions)
 - [x] [Convenience extensions](./convenience-extensions)
