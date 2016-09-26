@@ -32,4 +32,4 @@
 
 ---
 
-- checkbox indicates that extensions is tested
+- checkbox indicates that all units in an extension was tested
