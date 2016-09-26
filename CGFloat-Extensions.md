@@ -1,4 +1,3 @@
-
 ## CGFloat extensions
 
 |Name | Type | Return Type | Description |
