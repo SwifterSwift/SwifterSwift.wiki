@@ -1,4 +1,4 @@
-# UINavigationBar extensions
+## UINavigationBar extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
