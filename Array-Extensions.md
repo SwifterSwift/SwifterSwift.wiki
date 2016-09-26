@@ -1,4 +1,3 @@
-
 ## Array extensions
 
 |Name | Type | Return Type | Description |
