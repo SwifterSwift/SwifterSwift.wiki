@@ -18,3 +18,7 @@ What's coming in future releases:
 - add more UICollectionView extensions
 - add extensions to UILabel (attributed strings: spacing)
 - add attributed title property to UIButton
+- UISegmentedControl extensions
+- UISlider extensions
+- add image to UINavigationBar title
+- more UITabBarController extensions
