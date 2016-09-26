@@ -1,4 +1,4 @@
-Whats new in v1.0.4
+Whats new (for v1.0.4)
 
 UILabelExtensions:
  - **requiredHeight**: Return required height for a label
