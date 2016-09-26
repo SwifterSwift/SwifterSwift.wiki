@@ -29,3 +29,7 @@
 - [ ] [UITextField extensions](./uitextfield-extensions)
 - [ ] [UIView extensions](./uiview-extensions)
 - [ ] [UIViewController extensions](./uiviewcontroller-extensions)
+
+---
+
+- checkbox indicates that extensions is tested
