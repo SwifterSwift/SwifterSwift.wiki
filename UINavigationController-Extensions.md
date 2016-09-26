@@ -1,4 +1,4 @@
-# UINavigationController extensions
+## UINavigationController extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
