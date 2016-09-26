@@ -1,4 +1,4 @@
-# UIColor extensions
+## UIColor extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
