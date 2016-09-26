@@ -1,4 +1,4 @@
-# UIViewController extensions
+## UIViewController extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
