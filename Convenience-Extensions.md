@@ -1,4 +1,3 @@
-
 ## Convenience extensions
 
 |Name | Type | Return Type | Description |
