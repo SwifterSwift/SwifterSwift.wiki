@@ -1,4 +1,4 @@
-# UIImage extensions
+## UIImage extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
