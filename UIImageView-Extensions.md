@@ -1,4 +1,4 @@
-# UIImageView extensions
+## UIImageView extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
