@@ -22,3 +22,4 @@ What's coming in future releases:
 - UISlider extensions
 - add image to UINavigationBar title
 - more UITabBarController extensions
+- more extensions for UITextView
