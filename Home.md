@@ -34,3 +34,4 @@ What's coming in future releases:
 - UISlider extensions
 - more UITabBarController extensions
 - more extensions for UITextView
+- add placeholder label to UITableView and UICollectionView
