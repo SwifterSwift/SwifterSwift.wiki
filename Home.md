@@ -1,6 +1,6 @@
 Welcome to the SwifterSwift wiki!
 
-What's New in 1.1:
+## What's New in 1.1:
 
 UISearchBarExtensions:
  - **textField**: Return the text field inside search bar
