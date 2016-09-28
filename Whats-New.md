@@ -49,7 +49,6 @@ DateExtensions:
  - **nearestHourQuarter**: Return nearest quarter to date
  - **nearestHalfHour**: Return nearest half hour to date
  - **changing(component, value)**: Return date by changing a component
-
  - Fixed a bug in nearestFiveMinutes, nearestTenMinutes where date was always rounded always to next 5, 10 mins
 
 
