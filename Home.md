@@ -35,3 +35,4 @@ What's coming in future releases:
 - more UITabBarController extensions
 - more extensions for UITextView
 - add placeholder label to UITableView and UICollectionView
+- add vibrattion to UIAlertController
