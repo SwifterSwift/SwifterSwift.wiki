@@ -53,6 +53,8 @@ DateExtensions:
  - Fixed a bug in nearestFiveMinutes, nearestTenMinutes where date was always rounded always to next 5, 10 mins
 
 
+
+
 ## v1.0.4
 
 UILabelExtensions:
