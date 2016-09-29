@@ -3,6 +3,8 @@
 |Name | Type | Return Type | Description |
 |:--- | :--- | :--- | :---: |
 |**add(component: Calendar.Component, value: Int)** | Function | -- | Add calendar components to date |
+|**adding(component: Calendar.Component, value: Int)** | Function | Date| Return date by adding a component |
+|**changing(component: Calendar.Component, value: Int)** | Function | Date| Return date by changing a component |
 |**beginning(of component: Calendar.Component)** | Function | Date | Return beginning of given date component |
 |**calendar** | Read-Only Variable | Calendar | Return user’s current calendar |
 |**dateString(ofStyle DateFormatter.Style)** | Function | String | Return date string from date |
@@ -24,6 +26,8 @@
 |**nanosecond** | Read-Only Variable | nanosecond | Nanoseconds from a date |
 |**nearestFiveMinutes** | Read-Only Variable | Date | Return nearest five minutes to date |
 |**nearestTenMinutes** | Read-Only Variable | Date | Return nearest ten minutes to date |
+|**nearestHourQuarter** | Read-Only Variable | Date | Return nearest quarter to date |
+|**nearestHalfHour** | Read-Only Variable | Date | Return nearest half hour to date |
 |**quarter** | Read-Only Variable | Int | Quarter |
 |**second** | Variable | Int | Seconds from a date |
 |**timeString(ofStyle DateFormatter.Style)** | Function | String | Return time string from date |
