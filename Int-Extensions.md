@@ -3,6 +3,7 @@
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
 |**abs** | Read-Only Variable | Int | Return absolute of integer value |
+|**asLocaleCurrency** | Read-Only Variable | String | Return string with number and current locale currency |
 |**degreesToRadians** | Read-Only Variable | Double | Return radian value of degree input |
 |**digits** | Variable | [Int] | Return array of digits of integer value |
 |**digitsCount** | Read-Only Variable | Int | Returns number of digits of integer value |
