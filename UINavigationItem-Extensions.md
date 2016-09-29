@@ -1,4 +1,4 @@
-## Character extensions
+## UINavigationItem extensions
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
