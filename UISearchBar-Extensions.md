@@ -3,4 +3,4 @@
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
-|**cancelButton** | Read-Only variable | UIButton? | Cancel button in search bar |
+|**textField** | Read-Only variable | UITextField? | Return the text field inside search bar |
