@@ -3,6 +3,7 @@
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
 |**abs** | Read-Only Variable | Float | Return absolute of float value |
+|**asLocaleCurrency** | Read-Only Variable | String | Return string with number and current locale currency |
 |**ceil** | Read-Only Variable | Float | Return ceil of float value |
 |**degreesToRadians** | Read-Only Variable | Float | Return radian value of degree input |
 |**Float ** Float** | Infix operator | Float | Return value of exponentiation |
