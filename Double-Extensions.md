@@ -3,6 +3,7 @@
 |Name | Type | Return Type | Description |
 |:--- | :--- | :---: | :--- |
 |**abs** | Read-Only Variable | Double | Return absolute of double value |
+|**asLocaleCurrency** | Read-Only Variable | String | Return string with number and current locale currency |
 |**ceil** | Read-Only Variable | Double | Return ceil of double value |
 |**degreesToRadians** | Read-Only Variable | Double | Return radian value of degree input |
 |**Double ** Double** | Infix operator | Double | Return value of exponentiation |
