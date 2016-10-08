@@ -8,3 +8,5 @@ What's coming in future releases:
 - add new init to Date to create date from String
 - check method names in UIButtonExtensions
 - add colors method to UINavigationBar
+- add completion handler to reload data in tableview and collectionview
+- add map extensions
