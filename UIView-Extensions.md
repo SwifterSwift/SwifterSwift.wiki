@@ -13,7 +13,7 @@
 |**height** | Variable | CGFloat | Height of view |
 |**isRightToLeft** | Read-Only variable | Bool | Return true if view is in RTL format |
 |**isVisible** | Read-Only Variable | Bool | Return true if view is visible in screen currently and not hidden |
-|**loadFromNibNamed(String, Bundle?)** | Static Function | UIView? | Add array of subviews to view |
+|** loadFromNib(named: String, Bundle?)** | Static Function | UIView? | Add array of subviews to view |
 |**removeSubViews()** | Function | -- | Remove all subviews in view |
 |**removeGestureRecognizers()** | Function | -- | Remove all gesture recognizers from view |
 |**rotate(byAngle, ofType, animated: Bool, duration, completion)** | Function | -- | Rotate view by angle on relative axis |
