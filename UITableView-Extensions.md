@@ -9,4 +9,4 @@
 |**removeTableHeaderView** | Function | -- | Remove Table HeaderView |
 |**scrollToBottom(animated: Bool)** | Function | -- | Scroll to bottom of TableView |
 |**scrollToTop(animated: Bool)** | Function | -- | Scroll to top of TableView |
-|**totalRows** | Read-Only variable | Int | Return number of all rows in all sections of table |
+|** numberOfRows** | Read-Only variable | Int | Return number of all rows in all sections of table |
