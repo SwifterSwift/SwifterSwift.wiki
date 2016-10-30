@@ -21,21 +21,17 @@
  	- **addTextField(text, placeholder, editingChangedTarget, editingChangedSelector)**: Add a text field to Alert.
 
  - **UINavigationBarExtensions**:
- 	- **func setColors(background: UIColor, text: UIColor)**: Set navigationBar background and text colors.
-
- - **UIAlertControllerExtensions**:
- 	- **func addAction(title: String, style: UIAlertActionStyle, isEnabled: Bool, handler: ((UIAlertAction) -> Void)?)**: Add an action to Alert.
- 	- **addTextField(text: String?, placeholder: String?, editingChangedTarget: Any?, editingChangedSelector: Selector?)**: Add a text field to Alert.
+ 	- **func setColors(background, text)**: Set Navigation Bar background and text colors.
 
 
 ###Updated Extensions:
 
- - **ArrayExtensions**:
- 	- func removeAll(item: Element) -> **func removeAll(_ item: Element))**
-
  - **ConvenienceExtensions**:
  	- var deviceHeight -> **var screenHeight**
  	- var deviceWidth -> **var screenWidth**
+
+ - **ArrayExtensions**:
+ 	- func removeAll(item: Element) -> **func removeAll(_ item: Element))**
 
  - **DateExtensions**:
  	- func add(component: Calendar.Component, value: Int) -> **add(_ component: Calendar.Component, value: Int)**
@@ -78,8 +74,6 @@
 
  - **UIViewExtensions**:
  	- func loadFromNibNamed(nibNamed: String, bundle : Bundle?) -> **func loadFromNib(named: String, bundle : Bundle?)**
-
-
 
 ###Removed Extensions:
  - **StringExtensions**:
