@@ -2,9 +2,9 @@
 
 |Name | Type | Return Type | Description |
 |:--- | :--- | :--- | :---: |
-|**add(component: Calendar.Component, value: Int)** | Function | -- | Add calendar components to date |
-|**adding(component: Calendar.Component, value: Int)** | Function | Date| Return date by adding a component |
-|**changing(component: Calendar.Component, value: Int)** | Function | Date| Return date by changing a component |
+|**add(_ component: Calendar.Component, value: Int)** | Function | -- | Add calendar components to date |
+|**adding(_ component: Calendar.Component, value: Int)** | Function | Date| Return date by adding a component |
+|**changing(_ component: Calendar.Component, value: Int)** | Function | Date| Return date by changing a component |
 |**beginning(of component: Calendar.Component)** | Function | Date | Return beginning of given date component |
 |**calendar** | Read-Only Variable | Calendar | Return user’s current calendar |
 |**dateString(ofStyle DateFormatter.Style)** | Function | String | Return date string from date |
@@ -16,7 +16,7 @@
 |**init(calendar, timeZone, era, year, month, day, hour, minute, second, nanosecond)** | Initializer | -- | Create a new Date |
 |**init(iso8601String: String)** | Initializer | -- | Create date object from ISO8601 string (yyyy-MM-dd'T'HH:mm:ss.SSSZ) |
 |**init(unixTimestamp: Double)** | Initializer | -- | Create new date object from UNIX timestamp |
-|**isIn(current: Calendar.Component)** | Function | Bool | Return true if date component in current given calendar component |
+|**isIn(_ current: Calendar.Component)** | Function | Bool | Return true if date component in current given calendar component |
 |**isInFuture** | Read-Only Variable | Bool | Return true if date is in future |
 |**isInPast** | Read-Only Variable | Bool | Return true if date is in past |
 |**isInToday** | Read-Only Variable | Bool | Return true if date is in today |
