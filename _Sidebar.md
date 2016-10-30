@@ -37,4 +37,4 @@
 
 ---
 
-- checkbox indicates that all units in an extension was tested
+- checkbox indicates that all units in an extension were tested
