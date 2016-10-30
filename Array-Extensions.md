@@ -11,7 +11,7 @@
 |**prepend(Item)** | Mutating function | -- | Prepend an element to array |
 |**push(Item)** | Mutating function | -- | Append an item to array |
 |**randomItem** | Variable | Element | Return random item from array |
-|**removeAll(Item)** | Mutating function | -- | Remove all instances of an item from array |
+|**removeAll(_ Item)** | Mutating function | -- | Remove all instances of an item from array |
 |**removeDuplicates()** | Mutating function | -- | Remove duplicates from array |
 |**shuffle()** | Mutating function | -- | Shuffle array |
 |**shuffled** | Variable | Array | Return shuffled version of array |
