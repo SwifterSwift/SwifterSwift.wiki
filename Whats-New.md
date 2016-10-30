@@ -33,6 +33,10 @@
  - **ArrayExtensions**:
  	- func removeAll(item: Element) -> **func removeAll(_ item: Element))**
 
+ - **ConvenienceExtensions**:
+ 	- var deviceHeight -> **var screenHeight**
+ 	- var deviceWidth -> **var screenWidth**
+
  - **DateExtensions**:
  	- func add(component: Calendar.Component, value: Int) -> **add(_ component: Calendar.Component, value: Int)**
  	- func adding(component: Calendar.Component, value: Int) -> **adding(_ component: Calendar.Component, value: Int)**
