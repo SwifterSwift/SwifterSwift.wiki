@@ -45,7 +45,7 @@
 |**toInt32** | Read-Only Variable | Int32? | Return Int32 value from string (if applicable) |
 |**toInt64** | Read-Only Variable | Int32? | Return Int64 value from string (if applicable) |
 |**toInt8** | Read-Only Variable | Int8? | Return Int8 value from string (if applicable) |
-|** toURL** | Read-Only Variable | URL? | Return URL from string (if applicable) |
+|**toURL** | Read-Only Variable | URL? | Return URL from string (if applicable) |
 |**trim()** | Function | -- | Removes spaces and new lines in beginning and end of string |
 |**trimmed** | Read-Only Variable | String | Return string with no spaces or new lines in beginning and end |
 |**truncate(toLength: Int, trailing: String)** | Mutating function | -- | Return truncated string (limited to a given number of characters) |
