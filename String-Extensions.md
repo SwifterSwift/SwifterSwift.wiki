@@ -24,7 +24,6 @@
 |**latinize()** | Function | -- | Latinize string |
 |**latinized** | Read-Only Variable | String | Return latinized string |
 |**lines** | Read-Only Variable | [String] | Returns array of strings separated by new lines |
-|**locale** | Read-Only Variable | Locale | Return current locale |
 |**mostCommonCharacter** | Read-Only Variable | String | Return most common character in string |
 |**random(ofLength: Int)** | Function | String | Return random string of given length |
 |**replace(_ String, with: String)** | Function | String | Replace part of string with another string |
