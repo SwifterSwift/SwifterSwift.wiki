@@ -1,3 +1,14 @@
+## v1.2.2
+
+###New Extensions:
+ - **UIColorExtensions**:
+ 	- **struct material**: get [Google material palette colors](https://material.google.com/style/color.html) with ease
+
+###Updated Extensions:
+ - **UIColorExtensions**:
+ 	- struct socialColors -> **struct social**
+
+
 ## v1.2.1
 
 ###New Extensions:
