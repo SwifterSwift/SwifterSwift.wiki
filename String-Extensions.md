@@ -84,6 +84,6 @@
 |**String * Int**| String | Repeat string multiple times. |
 
 ### Initializers:
-|Name | Return | Description |
+|Name | Description |
 |:--- | :--- |
 |**init?(base64: String)**| Create a new string from a base64 string (if applicable). |
