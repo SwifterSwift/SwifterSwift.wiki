@@ -40,6 +40,11 @@
 |**dateTimeString(ofStyle style: DateFormatter.Style = .medium)**| String | Date and time string from date. |
 |**isInCurrent(_ component: Calendar.Component)**| Bool | Check if date is in current given calendar component. |
 |**timeString(ofStyle style: DateFormatter.Style = .medium)**| String | Time string from date |
-|**init(calendar: Calendar?, timeZone: TimeZone?, era: Int?, year: Int?, month: Int?, day: Int?, hour: Int?, minute: Int?, second: Int?, nanosecond: Int?)**| -- | Create a new date form calendar components. |
-|**init(iso8601String: String)**| -- | Create date object from ISO8601 string. |
-|**init(unixTimestamp: Double)**| -- | Create new date object from UNIX timestamp. |
+
+
+### Initializers:
+|Name | Description |
+|:--- | :--- |
+|**init(calendar: Calendar?, timeZone: TimeZone?, era: Int?, year: Int?, month: Int?, day: Int?, hour: Int?, minute: Int?, second: Int?, nanosecond: Int?)**| Create a new date form calendar components. |
+|**init(iso8601String: String)**| Create date object from ISO8601 string. |
+|**init(unixTimestamp: Double)**| Create new date object from UNIX timestamp. |
