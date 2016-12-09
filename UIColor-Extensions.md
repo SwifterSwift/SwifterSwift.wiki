@@ -1,11 +1,31 @@
 ## UIColor extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**hexString** | Read-Only Variable | String | Return hexadecimal value string |
-|**init(hex, transparency = 1)** | Initializer | -- | Create new UIColor from hexadicimal value with an optional transparency |
-|**init(red, green, blue)** | Initializer | -- | Create new UIColor from RGB values |
-|**init(red, green, blue, transparency)** | Initializer | -- | Create new UIColor from RGB values with transparency |
-|**material** | Struct | -- | Google Material palette |
-|**random** | Static Read-Only Variable | UIColor | Return a random color |
-|**social** | Struct | -- | Brand identity colors of popular social media platforms |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**redComponent**| Red component of UIColor (read-only). |
+|**greenComponent**| Green component of UIColor (read-only). |
+|**blueComponent**| blue component of UIColor (read-only). |
+|**alpha**| Alpha of UIColor (read-only). |
+|**hexString**| Hexadecimal value string (read-only). |
+|**random**| Random color. |
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**blend(_ color1: UIColor, intensity1: CGFloat = 0.5, with color2: UIColor, intensity2: CGFloat = 0.5)**| UIColor | Blend two UIColors |
+
+
+### Initializers:
+|Name | Description |
+|:--- | :--- |
+|**init(hex: Int, transparency: CGFloat = 1)**| Create UIColor from hexadecimal value with optional transparency. |
+|**init(red: Int, green: Int, blue: Int, transparency: CGFloat = 1)**| Create UIColor from RGB values with optional transparency. |
+|****|  |
+
+
+### Structs:
+|Name | Description |
+|:--- | :--- |
+|**social**| Brand identity color of popular social media platform. |
+|**material**| Material colors |
