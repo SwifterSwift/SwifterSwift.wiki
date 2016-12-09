@@ -12,8 +12,7 @@
 |:--- | :--- | :--- |
 |**compressed(quality: CGFloat = 0.5)**| UIImage? | Compressed UIImage from original UIImage. |
 |**compressedData(quality: CGFloat = 0.5)**| Data? | Compressed UIImage data from original UIImage. |
-|**cropped(to rect: CGRect)**|  |  |
-|****| UIImage | UIImage Cropped to CGRect. |
+|**cropped(to rect: CGRect)**| UIImage | UIImage Cropped to CGRect. |
 |**scaled(toHeight: CGFloat, with orientation: UIImageOrientation? = nil)**| UIImage? | UIImage scaled to height with respect to aspect ratio. |
 |**scaled(toWidth: CGFloat, with orientation: UIImageOrientation? = nil)**| UIImage? | UIImage scaled to width with respect to aspect ratio. |
 |**filled(withColor color: UIColor)**| UIImage | UIImage filled with color |
