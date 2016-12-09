@@ -9,7 +9,7 @@
 |**string**| String from character. |
 
 ### Operators:
-|Name | Return Type | Description |
-|:--- | :---: | :--- |
+|Name | Return | Description |
+|:--- | :--- | :--- |
 |*| String | Repeat character multiple times. |
 
