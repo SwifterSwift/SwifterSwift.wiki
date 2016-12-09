@@ -23,4 +23,4 @@
 |**| Double | Value of exponentiation (example: 4.4 ** 0.5 = 2.0976176963). |
 |**√**| Double | Square root of double. |
 |**± (infix)**| (Double, Double) | Tuple of plus-minus operation (example: 2.5 ± 1.5 -> (4, 1)). |
-|**± (prefix)**| (Double, Double) | Tuple of plus-minus operation. (example: ± 2.5 -> (2.5, -2.5)) |
+|**± (prefix)**| (Double, Double) | Tuple of plus-minus operation (example: ± 2.5 -> (2.5, -2.5)). |
