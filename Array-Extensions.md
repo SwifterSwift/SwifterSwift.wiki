@@ -12,7 +12,7 @@
 
 ### Methods:
 |Name | Return Type | Description |
-|:--- | :---: | :--- |
+|:--- | :--- | :--- |
 |**item(at index: Int)**| Element? | Element at the given index if it exists. |
 |**firstIndex <Item: Equatable> (of item: Item)**| Int? | First index of a given item in an array. |
 |**lastIndex <Item: Equatable> (of item: Item)**| Int? | Last index of element in array. |
