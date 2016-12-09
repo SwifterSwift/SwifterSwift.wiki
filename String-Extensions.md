@@ -81,7 +81,7 @@
 |Name | Return | Description |
 |:--- | :--- | :--- |
 |**Int * String**| String | Repeat string multiple times. |
-|** String * Int**| String | Repeat string multiple times. |
+|String * Int| String | Repeat string multiple times. |
 
 ### Initializers:
 |Name | Return | Description |
