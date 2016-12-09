@@ -7,7 +7,7 @@
 
 - [x] [Array extensions](./array-extensions)
 - [x] [Character extensions](./character-extensions)
-- [x] [Convenience extensions](./convenience-extensions)
+- [x] [SwifterSwift](./swifterswift)
 - [x] [Date extensions](./date-extensions)
 - [x] [Dictionary extensions](./dictionary-extensions)
 - [x] [Double extensions](./double-extensions)
