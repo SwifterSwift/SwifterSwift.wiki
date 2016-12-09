@@ -20,8 +20,7 @@
 |**isInPast**| Check if date is in past. |
 |**isInToday**| Check if date is in today. |
 |**iso8601String**| ISO8601 string of format (yyyy-MM-dd'T'HH:mm:ss.SSS) from date. |
-|**nearestFiveMinutes**|  |
-|****| Nearest five minutes to date. |
+|**nearestFiveMinutes**| Nearest five minutes to date. |
 |**nearestTenMinutes**| Nearest ten minutes to date. |
 |**nearestHourQuarter**| Nearest quarter to date. |
 |**nearestHalfHour**| Nearest half hour to date. |
