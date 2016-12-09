@@ -36,5 +36,3 @@
 - [UITextView extensions](./uitextview-extensions)
 - [UIView extensions](./uiview-extensions)
 - [UIViewController extensions](./uiviewcontroller-extensions)
-
----
