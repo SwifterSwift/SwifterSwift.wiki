@@ -86,4 +86,4 @@
 ### Initializers:
 |Name | Return | Description |
 |:--- | :--- |
-|**init?(base64: String)** | Create a new string from a base64 string (if applicable). |
+|**init?(base64: String)**| Create a new string from a base64 string (if applicable). |
