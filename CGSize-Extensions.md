@@ -1,5 +1,6 @@
 ## CGSize extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**aspectFit(to boundingSize: CGSize)** | Function | CGSize | Aspect fit CGSize |
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**aspectFit(to boundingSize: CGSize)**| CGSize | Aspect fit CGSize. |
