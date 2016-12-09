@@ -21,7 +21,6 @@
 |:--- | :--- |
 |**init(hex: Int, transparency: CGFloat = 1)**| Create UIColor from hexadecimal value with optional transparency. |
 |**init(red: Int, green: Int, blue: Int, transparency: CGFloat = 1)**| Create UIColor from RGB values with optional transparency. |
-|****|  |
 
 
 ### Structs:
