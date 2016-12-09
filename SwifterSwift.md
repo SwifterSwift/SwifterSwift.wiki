@@ -1,39 +1,48 @@
-## Convenience extensions
+## SwifterSwift (convenience extensions)
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**appBuild** | Read-Only Variable | String? | Return app current build number |
-|**applicationIconBadgeNumber** | Variable | Int | Application icon badge number |
-|**appVersion** | Read-Only Variable | String? | Return app current version |
-|**batteryLevel** | Read-Only Variable | Float | Return current battery level |
-|**currentDevice** | Read-Only Variable | UIDevice | Return shared instance of current device |
-|**screenHeight** | Read-Only Variable | CGFloat | Return screen height |
-|**deviceModel** | Read-Only Variable | String | Return current device model |
-|**deviceName** | Read-Only Variable | String | Return current device name |
-|**deviceOrientation** | Read-Only Variable | UIDeviceOrientation | Return current orientation of device |
-|**screenWidth** | Read-Only Variable | CGFloat | Return screen width |
-|**isInDebuggingMode** | Read-Only Variable | Bool | Return true if app is running in debug mode |
-|**isMultitaskingSupported** | Read-Only Variable | Bool | Return true if multitasking is supported in current device |
-|**isNetworkActivityIndicatorVisible** | Variable | Bool | Network activity indicator visibility |
-|**isPad** | Read-Only Variable | Bool | Return true if device is iPad |
-|**isPhone** | Read-Only Variable | Bool | Return true if device is iPhone |
-|**isRegisteredForRemoteNotifications** | Read-Only Variable | Bool | Return true if device is registered for remote notifications for current app |
-|**isRunningOnSimulator** | Read-Only Variable | Bool | Return true if application is running on simulator |
-|**isStatusBarHidden** | Variable | Bool | Status bar visibility |
-|**keyWindow** | Read-Only Variable | UIView? | Return key window |
-|**mostTopViewController** | Variable | String? | Most top view controller |
-|**object(forKey)** | Function | Any? | Get an object from UserDefaults |
-|**string(forKey: String)** | Function | String? | Get a string from UserDefaults |
-|**integer(forKey: String)** | Function | Int? | Get an integer from UserDefaults |
-|**double(forKey: String)** | Function | Double? | Get a double from UserDefaults |
-|**float(forKey: String)** | Function | Float? | Get a float from UserDefaults |
-|**data(forKey)** | Function | Data? | Get a data from UserDefaults |
-|**bool(forKey)** | Function | Bool? | Get a bool from UserDefaults |
-|**array(forKey)** | Function | [Any]? | Get an array from UserDefaults |
-|**dictionary(forKey)** | Function | [String: Any]? | Get a dictionary from UserDefaults |
-|**set(value, forKey)** | Function | -- | Save an object to UserDefaults |
-|**sharedApplication** | Read-Only Variable | UIApplication | Return shared instance of UIApplication |
-|**statusBarStyle** | Variable | UIStatusBarStyle? | Current status bar style |
-|**systemVersion** | Read-Only Variable | String? | Return system current version |
-|**typeName(for object)** | Function | String | Return class name of object as string |
-|**userDefaults** | Read-Only Variable | UserDefaults | Return shared instance of standard UserDefaults |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**appDisplayName**| App's name (if applicable). |
+|**appBundleID**| App's bundle ID (if applicable). |
+|**statusBarHeight**| StatusBar height |
+|**appBuild**| App current build number (if applicable). |
+|**applicationIconBadgeNumber**| Application icon badge current number. |
+|**appVersion**| App's current version (if applicable). |
+|**batteryLevel**| Current battery level. |
+|**currentDevice**| Shared instance of current device. |
+|**screenHeight**| Screen height. |
+|**screenWidth**| Screen width. |
+|**deviceModel**| Current device model. |
+|**deviceName**| Current device name. |
+|**deviceOrientation**| Current orientation of device. |
+|**isInDebuggingMode**| Check if app is running in debug mode. |
+|**isMultitaskingSupported**| Check if multitasking is supported in current device. |
+|**isNetworkActivityIndicatorVisible**| Current status bar network activity indicator state. |
+|**isPad**| Check if device is iPad. |
+|**isPhone**| Check if device is iPhone. |
+|**isRegisteredForRemoteNotifications**| Check if device is registered for remote notifications for current app (read only). |
+|**isRunningOnSimulator**| Check if application is running on simulator (read only). |
+|**isStatusBarHidden**| Status bar visibility state. |
+|**keyWindow**| Key window (read only, if applicable). |
+|**mostTopViewController**| Most top view controller (if applicable). |
+|**sharedApplication**| Shared instance UIApplication. |
+|**statusBarStyle**| Current status bar style (if applicable). |
+|**systemVersion**| System current version (read-only). |
+|**userDefaults**| Shared instance of standard UserDefaults (read-only). |
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**didTakeScreenShot(_ action: @escaping () -> ())**| -- | Called when user takes a screenshot |
+|**object(forKey: String)**| Any? | Object from UserDefaults. |
+|**string(forKey: String)**| String? | String from UserDefaults. |
+|**integer(forKey: String)**| Int? | Integer from UserDefaults. |
+|**double(forKey: String)**| Double? | Double from UserDefaults. |
+|**data(forKey: String)**| Data? | Data from UserDefaults. |
+|**bool(forKey: String)**| Bool? | Bool from UserDefaults. |
+|**array(forKey: String)**| [Any]? | Array from UserDefaults. |
+|**dictionary(forKey: String)**| [String: Any]? | Dictionary from UserDefaults. |
+|**float(forKey: String)**| Float? | Float from UserDefaults. |
+|**set(value: Any?, forKey: String)**| -- | Save an object to UserDefaults. |
+|**typeName(for object: Any)**| String | Class name of object as string. |
