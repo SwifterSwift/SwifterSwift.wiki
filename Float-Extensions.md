@@ -23,4 +23,4 @@
 |**| Float | Value of exponentiation (example: 4.4 ** 0.5 = 2.0976176963). |
 |**√**| Float | Square root of float. |
 |**± (infix)**| (Float, Float) | Tuple of plus-minus operation (example: 2.5 ± 1.5 -> (4, 1)). |
-|**± (prefix)**| (Float, Float) | Tuple of plus-minus operation. (example: ± 2.5 -> (2.5, -2.5)) |
+|**± (prefix)**| (Float, Float) | Tuple of plus-minus operation (example: ± 2.5 -> (2.5, -2.5)). |
