@@ -1,5 +1,6 @@
 ## UILabel extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**requiredHeight** | Read-Only variable | CGFloat | Return required height for a label |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**requiredHeight**| Required height for a label |
