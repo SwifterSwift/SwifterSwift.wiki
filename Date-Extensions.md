@@ -1,39 +1,46 @@
 ## Date extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :--- | :---: |
-|**add(_ component: Calendar.Component, value: Int)** | Function | -- | Add calendar components to date |
-|**adding(_ component: Calendar.Component, value: Int)** | Function | Date| Return date by adding a component |
-|**changing(_ component: Calendar.Component, value: Int)** | Function | Date| Return date by changing a component |
-|**beginning(of component: Calendar.Component)** | Function | Date | Return beginning of given date component |
-|**calendar** | Read-Only Variable | Calendar | Return user’s current calendar |
-|**dateString(ofStyle DateFormatter.Style)** | Function | String | Return date string from date |
-|**dateTimeString(ofStyle DateFormatter.Style)** | Function | String | Return date and time string from date |
-|**day** | Variable | Int | Day from a date |
-|**end(of Calendar.Component)** | Function | Date? | Return date at the end of given date component |
-|**era** | Read-Only Variable | Int | Era |
-|**hour** | Variable | Int | Hour from a date |
-|**init(calendar, timeZone, era, year, month, day, hour, minute, second, nanosecond)** | Initializer | -- | Create a new Date |
-|**init(iso8601String: String)** | Initializer | -- | Create date object from ISO8601 string (yyyy-MM-dd'T'HH:mm:ss.SSSZ) |
-|**init(unixTimestamp: Double)** | Initializer | -- | Create new date object from UNIX timestamp |
-|**isIn(_ current: Calendar.Component)** | Function | Bool | Return true if date component in current given calendar component |
-|**isInFuture** | Read-Only Variable | Bool | Return true if date is in future |
-|**isInPast** | Read-Only Variable | Bool | Return true if date is in past |
-|**isInToday** | Read-Only Variable | Bool | Return true if date is in today |
-|**iso8601String** | Read-Only Variable | String | Return ISO8601 string (yyyy-MM-dd'T'HH:mm:ss.SSS) from date |
-|**minute** | Variable | Int | Minutes from a date |
-|**month** | Variable | Int | Month |
-|**nanosecond** | Read-Only Variable | nanosecond | Nanoseconds from a date |
-|**nearestFiveMinutes** | Read-Only Variable | Date | Return nearest five minutes to date |
-|**nearestTenMinutes** | Read-Only Variable | Date | Return nearest ten minutes to date |
-|**nearestHourQuarter** | Read-Only Variable | Date | Return nearest quarter to date |
-|**nearestHalfHour** | Read-Only Variable | Date | Return nearest half hour to date |
-|**quarter** | Read-Only Variable | Int | Quarter |
-|**second** | Variable | Int | Seconds from a date |
-|**timeString(ofStyle DateFormatter.Style)** | Function | String | Return time string from date |
-|**timeZone** | Read-Only Variable | TimeZone | Return time zone used by system |
-|**unixTimestamp** | Read-Only Variable | Double | Get UNIX timestamp from date |
-|**weekday** | Read-Only Variable | Int | Weekday from a date |
-|**weekOfMonth** | Read-Only Variable | Int | Week of month |
-|**weekOfYear** | Read-Only Variable | Int | Week of year |
-|**year** | Variable | Int | Year |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**calendar**| User’s current calendar. |
+|**era**| Era. |
+|**year**| Year. |
+|**quarter**| Quarter. |
+|**month**| Month. |
+|**weekOfYear**| Week of year. |
+|**weekOfMonth**| Week of month. |
+|**weekday**| Weekday. |
+|**day**| Day. |
+|**hour**| Hour. |
+|**minute**| Minutes. |
+|**second**| Seconds. |
+|**nanosecond**| Nanoseconds. |
+|**isInFuture**| Check if date is in future. |
+|**isInPast**| Check if date is in past. |
+|**isInToday**| Check if date is in today. |
+|**iso8601String**| ISO8601 string of format (yyyy-MM-dd'T'HH:mm:ss.SSS) from date. |
+|**nearestFiveMinutes**|  |
+|****| Nearest five minutes to date. |
+|**nearestTenMinutes**| Nearest ten minutes to date. |
+|**nearestHourQuarter**| Nearest quarter to date. |
+|**nearestHalfHour**| Nearest half hour to date. |
+|**timeZone**| Time zone used by system. |
+|**unixTimestamp**| UNIX timestamp from date. |
+
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**add(_ component: Calendar.Component, value: Int)**| -- | Add calendar component to date. |
+|**adding(_ component: Calendar.Component, value: Int)**| Date | Date by adding multiples of calendar component. |
+|**changing(_ component: Calendar.Component, value: Int)**| Date | Date by changing value of calendar component. |
+|**beginning(of component: Calendar.Component)**| Date? | Data at the beginning of calendar component. |
+|**end(of component: Calendar.Component)**| Date? | Date at the end of calendar component. |
+|**dateString(ofStyle style: DateFormatter.Style = .medium)**| String | Date string from date. |
+|**dateTimeString(ofStyle style: DateFormatter.Style = .medium)**| String | Date and time string from date. |
+|**isInCurrent(_ component: Calendar.Component)**| Bool | Check if date is in current given calendar component. |
+|**timeString(ofStyle style: DateFormatter.Style = .medium)**| String | Time string from date |
+|**init(calendar: Calendar?, timeZone: TimeZone?, era: Int?, year: Int?, month: Int?, day: Int?, hour: Int?, minute: Int?, second: Int?, nanosecond: Int?)**| -- | Create a new date form calendar components. |
+|**init(iso8601String: String)**| -- | Create date object from ISO8601 string. |
+|**init(unixTimestamp: Double)**| -- | Create new date object from UNIX timestamp. |
