@@ -1,21 +1,32 @@
 ## Int extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**abs** | Read-Only Variable | Int | Return absolute of integer value |
-|**asLocaleCurrency** | Read-Only Variable | String | Return string with number and current locale currency |
-|**degreesToRadians** | Read-Only Variable | Double | Return radian value of degree input |
-|**digits** | Variable | [Int] | Return array of digits of integer value |
-|**digitsCount** | Read-Only Variable | Int | Returns number of digits of integer value |
-|**gcd(of n)** | Function | Int | Return greatest common divisor of integer value and n |
-|**Int ** Int** | Infix operator | Double | Return value of exponentiation |
-|**isEven** | Read-Only Variable | Bool | Checks if integer value is even |
-|**isOdd** | Read-Only Variable | Bool | Checks if integer value is odd |
-|**lcm(of n)** | Function | Int | Return least common multiple of integer value and n |
-|**radiansToDegrees** | Read-Only Variable | Double | Return degree value of radian input |
-|**randomBetween(min, max)** | Static Function | Int | Return random integer value between two integer values |
-|**romanNumeral** | Read-Only Variable | String? | Return roman numeral from an integer (I, II, IV, X,..) |
-|**timeString** | Read-Only Variable | String | Return string of format (XXh XXm) from seconds Int |
-|**± (Int, Int)** | Infix operator | (Int, Int) | Return tuple of plus-minus operation |
-|**± Int** | Prefix operator | (Int, Int) | Return tuple of plus-minus operation |
-|**√ Int** | Prefix operator | Double | Return square root of value |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**abs**| Absolute value of integer. |
+|**asLocaleCurrency**| String with number and current locale currency. |
+|**degreesToRadians**| Radian value of degree input. |
+|**digits**| Array of digits of integer value. |
+|**digitsCount**| Number of digits of integer value. |
+|**isEven**| Check if integer is even. |
+|**isOdd**| Check if integer is odd. |
+|**radiansToDegrees**| Degree value of radian input |
+|**romanNumeral**| Roman numeral string from integer (if applicable). |
+|**timeString**| String of format (XXh XXm) from seconds Int |
+
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**gcd(of n: Int)**| Int | Greatest common divisor of integer value and n. |
+|**lcm(of n: Int)**| Int | Least common multiple of integer and n. |
+|**randomBetween(min: Int, max: Int)**| Int | Random integer between two integer values. |
+
+
+### Operators:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**| Int | Value of exponentiation (example: 2 ** 3 = 8). |
+|**√**| Double | Square root of float. |
+|**± (infix)**| (Int, Int) | Tuple of plus-minus operation (example: 2 ± 3 -> (5, -1)). |
+|**± (prefix)**| (Int, Int) | Tuple of plus-minus operation (example: ± 2 -> (2, -2)). |
