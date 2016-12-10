@@ -1,3 +1,19 @@
+# v1.3
+This version adds **more than 90 new extensions** making it the widest extensions library available online for Swift 3 with **more than 360 properties and methods for more than 35 type**.
+This is the biggest update since library launch! we're so excited 🤓
+
+Here are some changes:
+- Updated some properties and methods names to follow [Swift API Design Guidelines](https://developer.apple.com/videos/play/wwdc2016/403/).
+- Added default values to methods parameters (where possible).
+- All units documentation has been re-written in xcode,
+  - Now you see "**SwifterSwift:** " at the beginning of description to know the source of the extension while writing your code.
+  - All method parameters and return types has been documented in xcode as well.
+  - All extensions documentation has been re-written in [Wiki](https://github.com/omaralbeik/SwifterSwift/wiki), separating properties from methods in different tables.
+- All extensions files re-organized in separate extensions based on type (properties, methods, initializers, ..)
+- Fixed some bugs where some extensions were not public.
+- New section explaining how to add new extensions in [Contributing Guidelines](https://github.com/omaralbeik/SwifterSwift/blob/master/CONTRIBUTING.md)
+- And finally: new logo
+
 ## v1.2.2
 
 ###New Extensions:
