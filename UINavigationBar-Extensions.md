@@ -1,7 +1,8 @@
 ## UINavigationBar extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**makeTransparent(withTint: UIColor)** | Function | -- | Make navigation bar transparent |
-|**setTitleFont(font: UIFont, with color: UIColor)** | Function | -- | Set Navigation Bar title, title color and font |
-|**setColors(background: UIColor, text: UIColor)** | Function | -- | Set Navigation Bar background and text colors |
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**setTitleFont(_ font: UIFont, color: UIColor = UIColor.black)**| -- | Set Navigation Bar title, title color and font. |
+|**makeTransparent(withTint: UIColor = .white)**| -- | Make navigation bar transparent. |
+|**setColors(background: UIColor, text: UIColor)**| -- | Set navigationBar background and text colors |
