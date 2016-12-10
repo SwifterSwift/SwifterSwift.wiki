@@ -1,5 +1,6 @@
 ## UINavigationItem extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**replaceTitle(with image: UIImage)** | Function | -- | Replace title with an image in naivgation item |
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**replaceTitle(with image: UIImage)**| -- | Replace title label with an image in naivgation item. |
