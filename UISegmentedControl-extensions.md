@@ -1,6 +1,7 @@
 ## UISegmentedControl extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**segmentTitles** | Variable | [String?] | Segments titles |
-|**segmentImages** | Variable | [UIImage?]| Segments images |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**segmentTitles**| Segments titles. |
+|**segmentImages**| Segments images. |
