@@ -1,9 +1,14 @@
 ## UITextField extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**isEmpty** | Read-Only Variable | Bool | Return true if text field is empty |
-|**trimmedText** | Read-Only Variable | String? | Return text with no spaces or new lines in beginning and end |
-|**setPlaceHolderTextColor(_ color: UIColor)** | Function | -- | Set place holder text color |
-|**leftViewTintColor** | Variable | UIColor? | Left view tint color |
-|**rightViewTintColor** | Variable | UIColor? | Right view tint color |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**isEmpty**| Check if text field is empty. |
+|**trimmedText**| Return text with no spaces or new lines in beginning and end. |
+|**leftViewTintColor**| Left view tint color. |
+|**rightViewTintColor**| Right view tint color. |
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**setPlaceHolderTextColor(_ color: UIColor)**| -- | Set placeholder text color. |
