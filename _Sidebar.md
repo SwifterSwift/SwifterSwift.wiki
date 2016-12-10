@@ -38,5 +38,5 @@
 - [UITableView](./uitableview-extensions)
 - [UITextField](./uitextfield-extensions)
 - [UITextView](./uitextview-extensions)
-- [UIViewController](./uiviewcontroller-extensions)
 - [UIView](./uiview-extensions)
+- [UIViewController](./uiviewcontroller-extensions)
