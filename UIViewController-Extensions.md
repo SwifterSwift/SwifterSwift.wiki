@@ -1,9 +1,15 @@
 ## UIViewController extensions
 
-|Name | Type | Return Type | Description |
-|:--- | :--- | :---: | :--- |
-|**addNotificationObserver(Notification.Name, Selector)** | Function | -- | Assign as listener to notification |
-|**isVisible** | Read-Only Variable | Bool | Return true if ViewController is onscreen and not hidden |
-|**navigationBar** | Read-Only Variable | UINavigationBar? | Return navigationBar in a ViewController |
-|**removeNotificationObserver(Notification.Name)** | Function | -- | Unassign as listener to notification |
-|**removeNotificationsObserver()** | Function | -- | Unassign as listener from all notifications |
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**isVisible**| Check if ViewController is onscreen and not hidden. |
+|**navigationBar**| NavigationBar in a ViewController. |
+
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**addNotificationObserver(name: Notification.Name, selector: Selector)**| -- | Assign as listener to notification. |
+|**removeNotificationObserver(name: Notification.Name)**| -- | Unassign as listener to notification. |
+|**removeNotificationsObserver()**| -- | Unassign as listener from all notifications. |
