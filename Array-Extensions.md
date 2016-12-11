@@ -20,7 +20,6 @@
 |**prepend(_ newElement: Element)**| -- | Insert an element at the beginning of array. |
 |**push(_ newElement: Element)**| -- | Insert an element to the end of array. |
 |**shuffle()**| -- | Shuffle array. |
-|**contains(_ element: Element)**| Bool | Check if array contains an element. |
 |**contains(_ elements: [Element])**| Bool | Check if array contains an array of elements. |
 |**indexes(of item: Element)**| [Int] | All indexes of specified item. |
 |**removeAll(_ item: Element)**| -- | Remove all instances of an item from array. |
