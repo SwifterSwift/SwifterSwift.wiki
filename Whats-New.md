@@ -1,3 +1,8 @@
+# v1.3.1
+###ArrayExtensions:
+- removed duplicated contains method
+- use of reduce to remove duplicates (Thanks to [sairamkotha](https://github.com/sairamkotha))
+
 # v1.3
 This version adds **more than 90 new extensions** making it the widest extensions library available online for Swift 3 with **more than 360 properties and methods for more than 35 type**.
 This is the biggest update since library launch! we're so excited 🤓
