@@ -23,6 +23,7 @@
 - [UIAlertController](./uialertcontroller-extensions)
 - [UIBarButtonItem](./uibarbuttonitem-extensions)
 - [UIButton](./uibutton-extensions)
+- [UICollectionView](./uicollectionview-extensions)
 - [UIColor](./uicolor-extensions)
 - [UIImage](./uiimage-extensions)
 - [UIImageView](./uiimageview-extensions)
