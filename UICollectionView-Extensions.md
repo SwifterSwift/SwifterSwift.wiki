@@ -1,0 +1,14 @@
+## UICollectionView extensions
+
+### Properties:
+|Name | Description |
+|:--- | :--- |
+|**indexPathForLastItem**| Index path of last item in collectionView. |
+|**lastSection**| Index of last section in collectionView. |
+|**numberOfItems**| Number of all items in all sections of collectionView. |
+
+
+### Methods:
+|Name | Return | Description |
+|:--- | :--- | :--- |
+|**indexPathForLastItem(in section: Int)**| IndexPath? | IndexPath for last item in section. |
