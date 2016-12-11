@@ -1,3 +1,6 @@
+# v1.3.2
+Added [CollectionViewExtensions](https://github.com/omaralbeik/SwifterSwift/wiki/uicollectionview-extensions)
+
 # v1.3.1
 ###ArrayExtensions:
 - removed duplicated contains method
