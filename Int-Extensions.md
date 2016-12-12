@@ -13,7 +13,7 @@
 |**radiansToDegrees**| Degree value of radian input |
 |**romanNumeral**| Roman numeral string from integer (if applicable). |
 |**timeString**| String of format (XXh XXm) from seconds Int |
-
+|**kFormatted**| String formatted for values over ±1000 (example: 1k, -2k, 100k, 1kk, -5kk..) |
 
 ### Methods:
 |Name | Return | Description |
