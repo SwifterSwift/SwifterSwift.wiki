@@ -1,4 +1,4 @@
-# v1.3.3 
+# v1.3.4
 ###UIViewExtensions:
  - **func addConstraints(withFormat: String, views: UIView...)**: Add Visual Format constraints
  - **func fillToSuperview()**: Anchor all sides of the view into it's superview
