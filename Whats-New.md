@@ -1,3 +1,7 @@
+# v1.3.5
+###DateExtensions:
+Fixed a bug in DateExtensinos where year was not set correctly. Thanks to [songhailiang](https://github.com/songhailiang) you for reporting this bug.
+
 # v1.3.4
 ###UIViewExtensions:
  - **func addConstraints(withFormat: String, views: UIView...)**: Add Visual Format constraints
