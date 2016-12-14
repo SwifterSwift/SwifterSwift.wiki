@@ -1,3 +1,9 @@
+# v1.3.6
+###UIViewExtensions:
+- Fixed bugs in **fadeIn**, **fadeOut** and **rotate(byAngle)** methods. Thanks to [bastianschilbe](https://github.com/bastianschilbe) you for reporting.
+- Removed **isVisible** property since it was causing many problems and not working correctly.
+- Added **parentViewController** property to return view's parent view controller.
+
 # v1.3.5
 ###DateExtensions:
 Fixed a bug in DateExtensinos where year was not set correctly. Thanks to [songhailiang](https://github.com/songhailiang) you for reporting this bug.
