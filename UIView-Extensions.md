@@ -16,7 +16,7 @@
 |**firstResponder**| First responder. |
 |**height**| Height of view. |
 |**isRightToLeft**| Check if view is in RTL format. |
-|**isVisible**| Check if view is visible in screen currently and not hidden. |
+|**parentViewController**| Get view's parent view controller (if applicable). |
 |**screenshot**| Take screenshot of view (if applicable). |
 |**shadowColor**| Shadow color of view; also inspectable from Storyboard. |
 |**shadowOffset**| Shadow offset of view; also inspectable from Storyboard. |
