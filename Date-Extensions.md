@@ -45,6 +45,6 @@
 ### Initializers:
 |Name | Description |
 |:--- | :--- |
-|**init(calendar: Calendar?, timeZone: TimeZone?, era: Int?, year: Int?, month: Int?, day: Int?, hour: Int?, minute: Int?, second: Int?, nanosecond: Int?)**| Create a new date form calendar components. |
+|**init?(calendar: Calendar?, timeZone: TimeZone?, era: Int?, year: Int?, month: Int?, day: Int?, hour: Int?, minute: Int?, second: Int?, nanosecond: Int?)**| Create a new date form calendar components. |
 |**init(iso8601String: String)**| Create date object from ISO8601 string. |
-|**init(unixTimestamp: Double)**| Create new date object from UNIX timestamp. |
+|**init?(unixTimestamp: Double)**| Create new date object from UNIX timestamp. |
