@@ -22,7 +22,7 @@
 |**iso8601String**| ISO8601 string of format (yyyy-MM-dd'T'HH:mm:ss.SSS) from date. |
 |**nearestFiveMinutes**| Nearest five minutes to date. |
 |**nearestTenMinutes**| Nearest ten minutes to date. |
-|**nearestHourQuarter**| Nearest quarter to date. |
+|**nearestQuarterHour**| Nearest quarter hour to date. |
 |**nearestHalfHour**| Nearest half hour to date. |
 |**timeZone**| Time zone used by system. |
 |**unixTimestamp**| UNIX timestamp from date. |
