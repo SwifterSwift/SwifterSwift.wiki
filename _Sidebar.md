@@ -8,6 +8,7 @@
 - [Array](./array-extensions)
 - [Bool](./bool-extensions)
 - [Character](./character-extensions)
+- [Collection](./collection-extensions)
 - [Data](./data-extensions)
 - [Date](./date-extensions)
 - [Dictionary](./dictionary-extensions)
