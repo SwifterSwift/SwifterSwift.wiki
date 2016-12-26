@@ -1,3 +1,9 @@
+# v1.4
+- Swift Package Manager support
+
+# v1.3.9
+- Extension moved to Source directory, tests moved to Tests directory for a cleaner structure
+
 # v1.3.8
 ###CollectionExtensions:
 - Added **forEachInParallel**. Thanks to [Siarhei Fiedartsou](https://github.com/SiarheiFedartsou) for contributing.
