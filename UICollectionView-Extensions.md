@@ -12,3 +12,4 @@
 |Name | Return | Description |
 |:--- | :--- | :--- |
 |**indexPathForLastItem(in section: Int)**| IndexPath? | IndexPath for last item in section. |
+|**reloadData(_ completion: () -> Void)**| -- | Reload data with a completion handler. |
