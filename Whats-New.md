@@ -13,7 +13,6 @@
 
 ###Misc.
 - Fixed typos in README.
-- Updated tests. Thanks to [Siarhei Fiedartsou](https://github.com/SiarheiFedartsou) for contributing.
 
 # v1.3.7
 ###DateExtensions:
