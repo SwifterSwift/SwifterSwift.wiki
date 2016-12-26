@@ -1,3 +1,20 @@
+# v1.3.8
+###CollectionExtensions:
+- Added **forEachInParallel**. Thanks to [Siarhei Fiedartsou](https://github.com/SiarheiFedartsou) for contributing.
+
+###TableViewExtensions:
+- Added **reloadData(_ completion: () -> Void)**.
+
+###CollectionViewExtensions:
+- Added **reloadData(_ completion: () -> Void)**.
+
+###UIButtonExtensions:
+- Refactored setForAllStates methods code. Thanks to [Ronan Rodrigo Nunes](https://github.com/ronanrodrigo)
+
+###Misc.
+- Fixed typos in README.
+- Updated tests. Thanks to [Siarhei Fiedartsou](https://github.com/SiarheiFedartsou) for contributing.
+
 # v1.3.7
 ###DateExtensions:
 - Changed **nearestHourQuarter** to **nearestQuarterHour**. Thanks to [Robert Nix](https://github.com/rpural) for reporting.
