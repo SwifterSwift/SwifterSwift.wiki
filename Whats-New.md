@@ -1,3 +1,28 @@
+# v1.4.1
+###DateExtensions:
+- Added **enum DayNameStyle**.
+- Added **enum MonthNameStyle**.
+- Added **isInYesterday**.
+- Added **isInTomorrow**.
+- Added **nearestHour**.
+- Added **dayName(ofStyle style: DayNameStyle)**.
+- Added **monthName(ofStyle style: MonthNameStyle)**.
+
+###UISearchBarExtensions:
+- Added **trimmedText**.
+
+###UIColorExtensions:
+- Added **cssColors**.
+- Added **init?(hexString: String, transparency: CGFloat)**.
+- Added **shortHexString**.
+- Added **shortHexOrHexString**.
+
+###StringExtensions:
+- Added **subscript(i: Int)**.
+- Added **subscript(range: CountableRange<Int>)**.
+- Added **subscript(range: ClosedRange<Int>)**.
+
+
 # v1.4
 - Swift Package Manager support
 
