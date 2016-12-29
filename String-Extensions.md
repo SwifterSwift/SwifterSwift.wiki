@@ -66,6 +66,9 @@
 |**reverse()**| -- | Reverse string. |
 |**splited(by separator: Character)**| [String] | Array of strings separated by given string. |
 |**start(with prefix: String, caseSensitive: Bool = true)**| Bool | Check if string starts with substring. |
+|**subscript(i: Int)**| String? | Subscript string with index. |
+|**subscript(range: CountableRange<Int>)**| String? | Subscript string within a half-open range. |
+|**subscript(range: ClosedRange<Int>)**| String? | Subscript string within a closed range. |
 |**date(withFormat format: String)**| Date? | Date object from string of date format. |
 |**trim()**| -- | Removes spaces and new lines in beginning and end of string. |
 |**truncate(toLength: Int, trailing: String? = "...")**| -- | Truncate string (cut it to a given number of characters). |
