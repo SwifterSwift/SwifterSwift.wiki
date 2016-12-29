@@ -8,6 +8,8 @@
 |**blueComponent**| blue component of UIColor (read-only). |
 |**alpha**| Alpha of UIColor (read-only). |
 |**hexString**| Hexadecimal value string (read-only). |
+|**shortHexString**| Short hexadecimal value string (read-only, if applicable). |
+|**shortHexOrHexString**| Short hexadecimal value string, or full hexadecimal string if not possible (read-only). |
 |**random**| Random color. |
 
 ### Methods:
@@ -21,6 +23,7 @@
 |:--- | :--- |
 |**init(hex: Int, transparency: CGFloat = 1)**| Create UIColor from hexadecimal value with optional transparency. |
 |**init(red: Int, green: Int, blue: Int, transparency: CGFloat = 1)**| Create UIColor from RGB values with optional transparency. |
+|**init?(hexString: String, transparency: CGFloat)**| Create UIColor from hexadecimal string with optional transparency (if applicable). |
 
 
 ### Structs:
@@ -28,3 +31,4 @@
 |:--- | :--- |
 |**social**| Brand identity color of popular social media platform. |
 |**material**| Material colors |
+|**css**| CSS colors |
