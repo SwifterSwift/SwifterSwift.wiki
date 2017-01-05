@@ -17,6 +17,7 @@
 |**deviceName**| Current device name. |
 |**deviceOrientation**| Current orientation of device. |
 |**isInDebuggingMode**| Check if app is running in debug mode. |
+|**isInTestFlight**| Check if app is running in TestFlight mode. |
 |**isMultitaskingSupported**| Check if multitasking is supported in current device. |
 |**isNetworkActivityIndicatorVisible**| Current status bar network activity indicator state. |
 |**isPad**| Check if device is iPad. |
