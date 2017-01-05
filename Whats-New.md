@@ -1,3 +1,16 @@
+# v1.4.2
+###CollectionExtensions:
+- Added **subscript (safe index: Index)**. Thanks to [Sai Ram Kotha](https://github.com/sairamkotha)
+
+###UIColorExtensions:
+- Added **complementary**
+- Added **init?(complementaryFor color: UIColor)**
+Thanks to [matt](https://github.com/ythecombinator)
+
+###SwifterSwift
+- Added **isInTestFlight**
+
+
 # v1.4.1
 ###DateExtensions:
 - Added **enum DayNameStyle**.
