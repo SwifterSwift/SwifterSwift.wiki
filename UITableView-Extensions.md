@@ -11,7 +11,7 @@
 ### Methods:
 |Name | Return | Description |
 |:--- | :--- | :--- |
-|**indexPathForLastRow(in section: Int)**| IndexPath? | IndexPath for last row in section. |
+|**indexPathForLastRow(inSection section: Int)**| IndexPath? | IndexPath for last row in section. |
 |**reloadData(_ completion: () -> Void)**| -- | Reload data with a completion handler. |
 |**removeTableFooterView()**| -- | Remove TableFooterView. |
 |**removeTableHeaderView()**| -- | Remove TableHeaderView. |
