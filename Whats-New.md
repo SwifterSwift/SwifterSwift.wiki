@@ -1,3 +1,35 @@
+# v1.4.3
+###UICollectionViewExtensions:
+- Fixed a bug in **indexPathForLastItem**.
+- Renamed **indexPathForLastItem(in section: Int)** to **indexPathForLastItem(inSection section: Int)** to match Apple naming conventions
+
+###UITableViewExtensions:
+- Fixed a bug in **indexPathForLastRow**.
+- Renamed **indexPathForLastRow(in section: Int)** to **indexPathForLastRow(inSection section: Int)** to match Apple naming conventions
+
+##StringExtensions
+- Fixed a bug in **count(of string: String, caseSensitive: Bool)**
+- Added **slicing(from i: Int, length: Int)**: Sliced string from a start index with length.
+- Added **slice(from i: Int, length: Int)**: Slice given string from a start index with length (if applicable).
+- Added **slicing(from start: Int, to end: Int)**: Sliced string from a start index to an end index.
+- Added **slice(from start: Int, to end: Int)**: Slice given string from a start index to an end index (if applicable).
+- Added **slicing(at i: Int)**: Sliced string from a start index.
+- Added **slice(at i: Int)**: Slice given string from a start index (if applicable).
+
+##StringExtensionsTests
+- Added tests for **count(of string: String, caseSensitive: Bool)**
+- Added tests for slicing methods
+
+##Contributing
+- Added **Releases Flow**
+- Updated **Adding new Extensions**
+
+##Misc
+- Introduced new [**releases Flow**](https://github.com/omaralbeik/SwifterSwift/blob/master/CONTRIBUTING.md#releases-flow)
+
+Thanks to [Paweł Urbanek](https://github.com/pawurb) and [Michael](https://github.com/muescha)
+
+
 # v1.4.2
 ###CollectionExtensions:
 - Added **subscript (safe index: Index)**. Thanks to [Sai Ram Kotha](https://github.com/sairamkotha)
