@@ -64,6 +64,12 @@
 |**random(ofLength: Int)**| String | Random string of given length. |
 |**replacing(_ substring: String, with newString: String)**| String | String by replacing part of string with another string. |
 |**reverse()**| -- | Reverse string. |
+|**slicing(from i: Int, length: Int)**| String? | Sliced string from a start index with length. |
+|**slice(from i: Int, length: Int)**| -- | Slice given string from a start index with length (if applicable). |
+|**slicing(from start: Int, to end: Int)**| String? | Sliced string from a start index to an end index. |
+|**slice(from start: Int, to end: Int)**| -- | Slice given string from a start index to an end index (if applicable). |
+|**slicing(at i: Int)**| String? | Sliced string from a start index. |
+|**slice(at i: Int)**| -- | Slice given string from a start index (if applicable). |
 |**splited(by separator: Character)**| [String] | Array of strings separated by given string. |
 |**start(with prefix: String, caseSensitive: Bool = true)**| Bool | Check if string starts with substring. |
 |**subscript(i: Int)**| String? | Subscript string with index. |
