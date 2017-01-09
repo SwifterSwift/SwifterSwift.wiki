@@ -5,6 +5,8 @@
 |:--- | :---: | :---: | :---: | :---: | :---: |
 | [**`base64Decoded`**](#base64Decoded) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`base64Encoded`**](#base64Encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`camelCased`**](#camelCased) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`containEmoji`**](#containEmoji) | Read-Only Property | 8+ | 9+ | NA | NA|
 
 
 ###base64Decoded
@@ -22,8 +24,37 @@ Example
 
 ###base64Encoded
 String encoded in base64 (read-Only, if applicable).
+ - **type**: Read-Only Property
+ - **return type**: String?
+ - **available on**: `iOS 8+` `tvOS 9+`
 
 Example
 ```swift
 "Hello World!".base64Encoded -> Optional("SGVsbG8gV29ybGQh")
+```
+
+--
+
+###camelCased
+CamelCase of string.
+ - **type**: Read-Only Property
+ - **return type**: String
+ - **available on**: `iOS 8+` `tvOS 9+`
+
+Example
+```swift
+"Some variable nAme".camelCased -> "someVariableName"
+```
+
+--
+
+###containEmoji
+Check if string contains one or more emojis.
+ - **type**: Read-Only Property
+ - **return type**: Bool
+ - **available on**: `iOS 8+` `tvOS 9+`
+
+Example
+```swift
+"string👨‍with😍emojis✊🏿".containEmoji -> true
 ```
