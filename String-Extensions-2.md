@@ -16,6 +16,7 @@ String decoded from base64 (read-Only, if applicable).
  - **type**: Read-Only Property
  - **return type**: String?
  - **available on**: `iOS 8+` `tvOS 9+`
+ - **tested for**: `iOS`
 
 Example
 ```swift
@@ -29,6 +30,7 @@ String encoded in base64 (read-Only, if applicable).
  - **type**: Read-Only Property
  - **return type**: String?
  - **available on**: `iOS 8+` `tvOS 9+`
+ - **tested for**: `iOS`
 
 Example
 ```swift
@@ -42,6 +44,7 @@ CamelCase of string.
  - **type**: Read-Only Property
  - **return type**: String
  - **available on**: `iOS 8+` `tvOS 9+`
+ - **tested for**: `iOS`
 
 Example
 ```swift
@@ -55,6 +58,7 @@ Check if string contains one or more emojis.
  - **type**: Read-Only Property
  - **return type**: Bool
  - **available on**: `iOS 8+` `tvOS 9+`
+ - **tested for**: `iOS`
 
 Example
 ```swift
@@ -72,6 +76,7 @@ Check if string contains one or more instance of substring.
    - **string**: substring to search for.
    - **caseSensitive**: set true for case sensitive search (default is true).
  - **Returns**: true if string contains one or more instance of substring.
+ - **tested for**: `iOS`
 
 Example
 ```swift
@@ -88,6 +93,7 @@ String by replacing part of string with another string.
    - **substring**: old substring to find and replace
    - **newString**: new string to insert in old string place
  - **Returns**: string after replacing substring with newString
+ - **tested for**: `iOS`
 
 Example
 ```swift
