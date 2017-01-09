@@ -7,9 +7,11 @@
 | [**`base64Encoded`**](#base64encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`camelCased`**](#camelcased) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`containEmoji`**](#containemoji) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`contain(string, caseSensitive)`**](#contain) | Method | 8+ | 9+ | NA | NA|
+| [**`replacing(substring, with newString)`**](#replacing) | Method | 8+ | 9+ | NA | NA|
 
 
-###base64Decoded
+### base64Decoded
 String decoded from base64 (read-Only, if applicable).
  - **type**: Read-Only Property
  - **return type**: String?
@@ -22,7 +24,7 @@ Example
 
 --
 
-###base64Encoded
+### base64Encoded
 String encoded in base64 (read-Only, if applicable).
  - **type**: Read-Only Property
  - **return type**: String?
@@ -35,7 +37,7 @@ Example
 
 --
 
-###camelCased
+### camelCased
 CamelCase of string.
  - **type**: Read-Only Property
  - **return type**: String
@@ -48,7 +50,7 @@ Example
 
 --
 
-###containEmoji
+### containEmoji
 Check if string contains one or more emojis.
  - **type**: Read-Only Property
  - **return type**: Bool
@@ -58,3 +60,7 @@ Example
 ```swift
 "string👨‍with😍emojis✊🏿".containEmoji -> true
 ```
+
+--
+
+### contain(_ string: String, caseSensitive: Bool = true)
