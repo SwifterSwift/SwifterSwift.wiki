@@ -2,7 +2,7 @@
 
 ### Overeview
 | Name | Type |
-|:--- | :---: |
+|:--- | :--- |
 | [**`base64Decoded`**](#base64decoded) | Read-Only Property |
 | [**`base64Encoded`**](#base64encoded) | Read-Only Property |
 | [**`camelCased`**](#camelcased) | Read-Only Property |
