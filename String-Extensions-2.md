@@ -1,12 +1,12 @@
 ## String Extensions
 
 ### Overeview
-| Name | Type | iOS | tvOS | watchOS | macOS |
-|:--- | :---: | :---: | :---: | :---: | :---: |
-| [**`base64Decoded`**](#base64decoded) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`base64Encoded`**](#base64encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`camelCased`**](#camelcased) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`containEmoji`**](#containemoji) | Read-Only Property | 8+ | 9+ | NA | NA|
+| Name | Type |
+|:--- | :---: |
+| [**`base64Decoded`**](#base64decoded) | Read-Only Property |
+| [**`base64Encoded`**](#base64encoded) | Read-Only Property |
+| [**`camelCased`**](#camelcased) | Read-Only Property |
+| [**`containEmoji`**](#containemoji) | Read-Only Property |
 | [**`contain(string, caseSensitive)`**](#contain_-string-string-casesensitive-bool--true) | Method | 8+ | 9+ | NA | NA|
 | [**`replacing(substring, with newString)`**](#replacing_-substring-string-with-newstring-string) | Method | 8+ | 9+ | NA | NA|
 
