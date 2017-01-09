@@ -8,7 +8,7 @@
 | [**`camelCased`**](#camelcased) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`containEmoji`**](#containemoji) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`contain(string, caseSensitive)`**](#contain_-string-string-casesensitive-bool--true) | Method | 8+ | 9+ | NA | NA|
-| [**`replacing(substring, with newString)`**](#replacing) | Method | 8+ | 9+ | NA | NA|
+| [**`replacing(substring, with newString)`**](#replacing_-substring-string-with-newstring-string) | Method | 8+ | 9+ | NA | NA|
 
 
 ### base64Decoded
