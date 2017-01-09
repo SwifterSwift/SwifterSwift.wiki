@@ -1,3 +1,8 @@
+# v1.4.5
+
+###tvOS Support:
+Thanks to [Paweł Urbanek](https://github.com/pawurb) for his great work adding tvOS target!
+
 
 # v1.4.3
 
