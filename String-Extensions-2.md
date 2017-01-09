@@ -11,7 +11,7 @@
 | [**`replacing(substring, with newString)`**](#replacing_-substring-string-with-newstring-string) | Method | 8+ | 9+ | NA | NA|
 
 
-### base64Decoded
+### [x] base64Decoded
 String decoded from base64 (read-Only, if applicable).
  - **type**: Read-Only Property
  - **return type**: String?
