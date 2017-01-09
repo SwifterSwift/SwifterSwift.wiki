@@ -3,10 +3,10 @@
 ### Overeview
 | Name | Type | iOS | tvOS | watchOS | macOS |
 |:--- | :---: | :---: | :---: | :---: | :---: |
-| [**`base64Decoded`**](#base64Decoded) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`base64Encoded`**](#base64Encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`camelCased`**](#camelCased) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`containEmoji`**](#containEmoji) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`base64Decoded`**](#base64decoded) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`base64Encoded`**](#base64encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`camelCased`**](#camelcased) | Read-Only Property | 8+ | 9+ | NA | NA|
+| [**`containEmoji`**](#containemoji) | Read-Only Property | 8+ | 9+ | NA | NA|
 
 
 ###base64Decoded
