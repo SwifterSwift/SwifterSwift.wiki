@@ -9,6 +9,9 @@
 
 ###base64Decoded
 String decoded from base64 (read-Only, if applicable).
+ - **type**: Read-Only Property
+ - **return type**: String?
+ - **available on**: `iOS 8+` `tvOS 9+`
 
 Example
 ```swift
