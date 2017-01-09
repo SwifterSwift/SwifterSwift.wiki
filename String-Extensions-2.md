@@ -7,7 +7,7 @@
 | [**`base64Encoded`**](#base64encoded) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`camelCased`**](#camelcased) | Read-Only Property | 8+ | 9+ | NA | NA|
 | [**`containEmoji`**](#containemoji) | Read-Only Property | 8+ | 9+ | NA | NA|
-| [**`contain(string, caseSensitive)`**](#contain) | Method | 8+ | 9+ | NA | NA|
+| [**`contain(string, caseSensitive)`**](#contain_-string-string-casesensitive-bool--true) | Method | 8+ | 9+ | NA | NA|
 | [**`replacing(substring, with newString)`**](#replacing) | Method | 8+ | 9+ | NA | NA|
 
 
@@ -64,3 +64,32 @@ Example
 --
 
 ### contain(_ string: String, caseSensitive: Bool = true)
+Check if string contains one or more instance of substring.
+
+ - **type**: Method
+ - **return type**: Bool
+ - **Parameters**:
+   - **string**: substring to search for.
+   - **caseSensitive**: set true for case sensitive search (default is true).
+ - **Returns**: true if string contains one or more instance of substring.
+
+Example
+```swift
+"Hello World!".contain("o", caseSensitive: false) -> true
+```
+
+--
+
+### replacing(_ substring: String, with newString: String)
+String by replacing part of string with another string.
+ - **type**: Method
+ - **return type**: String
+ - **Parameters**:
+   - **substring**: old substring to find and replace
+   - **newString**: new string to insert in old string place
+ - **Returns**: string after replacing substring with newString
+
+Example
+```swift
+"%number% items".replacing("%number%", with "10") -> "10 items"
+```
