@@ -1,3 +1,8 @@
+# v1.4.6
+
+###watchOS Support:
+Thanks to [Paweł Urbanek](https://github.com/pawurb) for his great work adding watchOS target!
+
 # v1.4.5
 
 ###tvOS Support:
