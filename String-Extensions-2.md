@@ -73,10 +73,10 @@ Check if string contains one or more instance of substring.
 
  - **type**: Method
  - **return type**: Bool
- - **Parameters**:
+ - **parameters**:
    - **string**: substring to search for.
    - **caseSensitive**: set true for case sensitive search (default is true).
- - **Returns**: true if string contains one or more instance of substring.
+ - **returns**: true if string contains one or more instance of substring.
  - **availability**: `iOS 8+` `tvOS 9+`
  - **unit tests**: `iOS`
 
@@ -91,10 +91,10 @@ Example
 String by replacing part of string with another string.
  - **type**: Method
  - **return type**: String
- - **Parameters**:
+ - **parameters**:
    - **substring**: old substring to find and replace
    - **newString**: new string to insert in old string place
- - **Returns**: string after replacing substring with newString
+ - **returns**: string after replacing substring with newString
  - **availability**: `iOS 8+` `tvOS 9+`
  - **unit tests**: `iOS`
 
