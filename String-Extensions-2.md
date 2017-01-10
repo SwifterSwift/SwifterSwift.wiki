@@ -1,6 +1,6 @@
 ## String Extensions
 
-### Overeview
+### Table of Contents
 | Name | Type |
 |:--- | :--- |
 | [**`base64Decoded`**](#base64decoded) | Read-Only Property |
