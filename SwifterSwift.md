@@ -35,6 +35,8 @@
 ### Methods:
 |Name | Return | Description |
 |:--- | :--- | :--- |
+|**delay(milliseconds: Double, queue: DispatchQueue = .main, completion: @escaping ()-> Void)**| -- | Delay function or closure call. |
+|**debounce(millisecondsDelay: Int, queue: DispatchQueue = .main, action: @escaping (()->()))**| ()->() | Debounce function or closure call. |
 |**didTakeScreenShot(_ action: @escaping () -> ())**| -- | Called when user takes a screenshot |
 |**object(forKey: String)**| Any? | Object from UserDefaults. |
 |**string(forKey: String)**| String? | String from UserDefaults. |
