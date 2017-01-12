@@ -1,3 +1,6 @@
+# v1.4.8
+General bug fixes and improvements.
+
 # v1.4.6
 
 ###watchOS Support:
