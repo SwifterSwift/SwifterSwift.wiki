@@ -1,7 +1,5 @@
 ## Dictionary extensions
 
-## Character extensions
-
 ### Methods:
 |Name | Return | Description |
 |:--- | :--- | :--- |
