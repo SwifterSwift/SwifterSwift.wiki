@@ -31,9 +31,10 @@ With over 100 new extensions, improved Cocoa support, new tests and many minor b
 
 ## New Tests
 - StringExtensionsTests
- - **testIsValidSchemedUrl**
 - NSAttributedStringExtensionsTests
 - UIColorExtensionsTests
+- DateExtensionsTests
+- CharacterExtensionsTests
 
 ## Improved Tests
 - **testAsLocaleCurrency**
