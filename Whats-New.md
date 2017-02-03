@@ -1,3 +1,43 @@
+# v1.6
+This is the biggest update since v1.3!
+With over 100 new extensions, improved Cocoa support, new tests and many minor bug fixes.
+
+## New Extensions
+- CGColorExtensions
+- NSColorExtensions
+- URLExtensions
+- StringExtensions
+ - **length**: Number of characters in string.
+ - **isValidSchemedUrl**: Check if string is a valid schemed URL.
+- UIImageExtensions:
+ - **original**: UIImage with .alwaysOriginal rendering mode.
+ - **template**: UIImage with .alwaysTemplate rendering mode.
+- UISearchBarExtensions:
+ - **clear**: Clear text.
+- UITextFieldExtensions:
+ - **clear**: Clear text.
+
+## Improved extensions
+- StringExtensions:
+ - **trimmed**
+ - **copyToPasteboard**
+ - **truncated**
+- SwifterSwift
+ - **isInTestFlight**
+- UIColorExtensions:
+ - **shortHexString**
+ - **complementary**
+ - **Improved initializers**
+
+## New Tests
+- StringExtensionsTests
+ - **testIsValidSchemedUrl**
+- NSAttributedStringExtensionsTests
+- UIColorExtensionsTests
+## Improved Tests
+- **testAsLocaleCurrency**
+
+
 # v1.4.8
 General bug fixes and improvements.
 
