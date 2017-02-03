@@ -1,3 +1,8 @@
+# v1.6.1
+Fixed Cocoapods.
+
+--
+
 # v1.6
 This is the biggest update since v1.3!
 With over 100 new extensions, improved Cocoa support, new tests and many minor bug fixes.
