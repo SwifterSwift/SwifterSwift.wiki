@@ -36,9 +36,6 @@ With over 100 new extensions, improved Cocoa support, new tests and many minor b
 - DateExtensionsTests
 - CharacterExtensionsTests
 
-## Improved Tests
-- **testAsLocaleCurrency**
-
 ## CodeCov!
 Added project to [CodeCov](codecov.io/gh/SwifterSwift/SwifterSwift) for better code coverage visualization.
 
