@@ -34,9 +34,14 @@ With over 100 new extensions, improved Cocoa support, new tests and many minor b
  - **testIsValidSchemedUrl**
 - NSAttributedStringExtensionsTests
 - UIColorExtensionsTests
+
 ## Improved Tests
 - **testAsLocaleCurrency**
 
+## CodeCov!
+Added project to [CodeCov](codecov.io/gh/SwifterSwift/SwifterSwift) for better code coverage visualization.
+
+--
 
 # v1.4.8
 General bug fixes and improvements.
