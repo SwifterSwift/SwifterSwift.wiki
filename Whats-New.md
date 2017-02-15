@@ -1,3 +1,9 @@
+# v1.6.2
+- Major bug fixes in DateExtensions.
+- New Tests.
+
+--
+
 # v1.6.1
 Fixed Cocoapods.
 
