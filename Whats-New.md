@@ -1,51 +1,64 @@
 # v1.6.3
 - New **Character** extensions
-    new * operator (repeat character n amount of times)
-    added isLowercased & isUppercased extensions
+    - new * operator (repeat character n amount of times)
+    - added isLowercased & isUppercased extensions
+
 - New **UICollectionView** extensions
-    new extensions to register/dequeue cells using UICollectionViewCell class as identifier
-    new extensions to register/dequeue reusable views using UICollectionReusableView class as identifier
+    - new extensions to register/dequeue cells using UICollectionViewCell class as identifier
+    - new extensions to register/dequeue reusable views using UICollectionReusableView class as identifier
+
 - New **UITableView** extensions
-    new extensions to register/dequeue cells using UITableViewCell class as identifier
-    new extensions to register/dequeue header/footer views using UITableViewHeaderFooterView as identifier
+    - new extensions to register/dequeue cells using UITableViewCell class as identifier
+    - new extensions to register/dequeue header/footer views using UITableViewHeaderFooterView as identifier
+
 - New **UIStoryboard** extensions
-    added extension to `instantiateViewController` with class as identifier
-    added extension get `mainStoryboard`
+    - added extension to `instantiateViewController` with class as identifier
+    - added extension get `mainStoryboard`
+
 - New **UIView** extensions
-    added quick getter and setter for frame’s X and Y values
+    - added quick getter and setter for frame’s X and Y values
+
 - New **Array** extensions
-    added `safeSwap` method as a fail safe way to swap to elements in an array
+    - added `safeSwap` method as a fail safe way to swap to elements in an array
+
 - New **NSView** extensions
-    `borderColor` (IBInspectable)
-    `borderWidth` (IBInspectable)
-    `cornerRadius` (IBInspectable)
-    `height`
-    `shadowColor` (IBInspectable)
-    `shadowOffset` (IBInspectable)
-    `shadowOpacity` (IBInspectable)
-    `shadowRadius` (IBInspectable)
-    `size`
-    `width`
-    `addSubviews(subviews:)`
-    `removeSubviews()`
+    - `borderColor` (IBInspectable)
+    - `borderWidth` (IBInspectable)
+    - `cornerRadius` (IBInspectable)
+    - `height`
+    - `shadowColor` (IBInspectable)
+    - `shadowOffset` (IBInspectable)
+    - `shadowOpacity` (IBInspectable)
+    - `shadowRadius` (IBInspectable)
+    - `size`
+    - `width`
+    - `addSubviews(subviews:)`
+    - `removeSubviews()`
+
 - New **Optional** extensions
-    `unwrapped(or:)` unwrap an optional or provide default value
-    `run(block:)` block to run if optional unwrapped is not nil
+    - `unwrapped(or:)` unwrap an optional or provide default value
+    - `run(block:)` block to run if optional unwrapped is not nil
+
 ### Improvements
 - Improve UIImageView extensions
-    fixes infinite recursive call in `blurred()` method 
-    removes superfluous error from `download(url:)` method completion block
+    - fixes infinite recursive call in `blurred()` method 
+    - removes superfluous error from `download(url:)` method completion block
+
 - Replace deprecated `M_PI` with `.pi`
+
 - Fixes wrong implementation of -= `CGPoint` operator
+
 - Improve Array extensions
     - properties with O(n) or higher complexity have been changed to methods
     - reduced shuffle method complexity by using Fisher-Yates algorithm and is now completely random
     - `removeDuplicates` renamed to `duplicatesRemoved`
     - remove generic constraint on `firstIndex(of:)` and `lastIndex(of:)` 
+
 - Improve String extensions
 - Improve Date extensions
 - Improve Data extensions
 - Improve Dictionary extensions
+
 ### Testing
 This release has drastically increased test coverage: currently 88%.
 Areas affected are:
