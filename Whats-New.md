@@ -1,13 +1,101 @@
+Version 1.6.3 write up 
+Open in new window  More actions
+### What's new in SwifterSwift Extensions?
+- New **Character** extensions
+    new * operator (repeat character n amount of times)
+    added isLowercased & isUppercased extensions
+- New **UICollectionView** extensions
+    new extensions to register/dequeue cells using UICollectionViewCell class as identifier
+    new extensions to register/dequeue reusable views using UICollectionReusableView class as identifier
+- New **UITableView** extensions
+    new extensions to register/dequeue cells using UITableViewCell class as identifier
+    new extensions to register/dequeue header/footer views using UITableViewHeaderFooterView as identifier
+- New **UIStoryboard** extensions
+    added extension to `instantiateViewController` with class as identifier
+    added extension get `mainStoryboard`
+- New **UIView** extensions
+    added quick getter and setter for frame’s X and Y values
+- New **Array** extensions
+    added `safeSwap` method as a fail safe way to swap to elements in an array
+- New **NSView** extensions
+    `borderColor` (IBInspectable)
+    `borderWidth` (IBInspectable)
+    `cornerRadius` (IBInspectable)
+    `height`
+    `shadowColor` (IBInspectable)
+    `shadowOffset` (IBInspectable)
+    `shadowOpacity` (IBInspectable)
+    `shadowRadius` (IBInspectable)
+    `size`
+    `width`
+    `addSubviews(subviews:)`
+    `removeSubviews()`
+- New **Optional** extensions
+    `unwrapped(or:)` unwrap an optional or provide default value
+    `run(block:)` block to run if optional unwrapped is not nil
+### Improvements
+- Improve UIImageView extensions
+    fixes infinite recursive call in `blurred()` method 
+    removes superfluous error from `download(url:)` method completion block
+- Replace deprecated `M_PI` with `.pi`
+- Fixes wrong implementation of -= `CGPoint` operator
+- Improve Array extensions
+    - properties with O(n) or higher complexity have been changed to methods
+    - reduced shuffle method complexity by using Fisher-Yates algorithm and is now completely random
+    - `removeDuplicates` renamed to `duplicatesRemoved`
+    - remove generic constraint on `firstIndex(of:)` and `lastIndex(of:)` 
+- Improve String extensions
+- Improve Date extensions
+- Improve Data extensions
+- Improve Dictionary extensions
+### Testing
+This release has drastically increased test coverage: currently 88%.
+Areas affected are:
+**Foundation**
+    - CharacterExtensions tests
+    - StringExtensions tests
+    - ArrayExtensions tests
+    - IntExtensions tests
+    - DateExtensions tests
+    - DataExtensions tests
+    - DoubleExtensions tests
+    - FloatExtensions tests
+    - CGFloatExtensions tests
+    - CGPointExtensions tests
+**UIKit**
+    - UIColorExtensions tests
+    - UIAlertControllerExtensions tests
+    - UIBarButtonItemExtensions tests
+    - UIButtonExtensions tests
+    - UITextViewExtensions tests
+    - UISegmentedControlExtensions tests
+    - UINavigationControllerExtensions tests
+    - UINavigationBarExtensions tests
+    - UINavigationItemExtensions tests
+    - UISliderExtensions tests
+    - UITableViewExtensions tests
+    - UICollectionViewExtensions tests
+    - UIViewControllerExtensions tests
+    - UIStoryboardExtensions tests
+    - UITextFieldExtensions tests
+    - UIViewExtensions tests
+    - UIImageExtensions tests
+**Cocoa**
+    - NSColorExtensions tests
+    - NSViewExtensions tests
+
+---
+
 # v1.6.2
 - Major bug fixes in DateExtensions.
 - New Tests.
 
---
+---
 
 # v1.6.1
 Fixed Cocoapods.
 
---
+---
 
 # v1.6
 This is the biggest update since v1.3!
@@ -50,21 +138,26 @@ With over 100 new extensions, improved Cocoa support, new tests and many minor b
 ## CodeCov!
 Added project to [CodeCov](codecov.io/gh/SwifterSwift/SwifterSwift) for better code coverage visualization.
 
---
+---
 
 # v1.4.8
 General bug fixes and improvements.
+
+---
 
 # v1.4.6
 
 ###watchOS Support:
 Thanks to [Paweł Urbanek](https://github.com/pawurb) for his great work adding watchOS target!
 
+---
+
 # v1.4.5
 
 ###tvOS Support:
 Thanks to [Paweł Urbanek](https://github.com/pawurb) for his great work adding tvOS target!
 
+---
 
 # v1.4.3
 
@@ -104,6 +197,7 @@ Thanks to [Paweł Urbanek](https://github.com/pawurb) for his great work adding 
 
 Thanks to [Paweł Urbanek](https://github.com/pawurb) and [Michael](https://github.com/muescha)
 
+---
 
 # v1.4.2
 
@@ -122,6 +216,7 @@ Thanks to [matt](https://github.com/ythecombinator)
 
 - Added **isInTestFlight**
 
+---
 
 # v1.4.1
 
@@ -151,14 +246,19 @@ Thanks to [matt](https://github.com/ythecombinator)
 - Added **subscript(range: CountableRange<Int>)**.
 - Added **subscript(range: ClosedRange<Int>)**.
 
+---
 
 # v1.4
 
 - Swift Package Manager support
 
+---
+
 # v1.3.9
 
 - Extension moved to Source directory, tests moved to Tests directory for a cleaner structure
+
+---
 
 # v1.3.8
 
@@ -177,6 +277,8 @@ Thanks to [matt](https://github.com/ythecombinator)
 ###Misc.
 - Fixed typos in README.
 
+---
+
 # v1.3.7
 
 ###DateExtensions:
@@ -192,6 +294,7 @@ Thanks to [matt](https://github.com/ythecombinator)
 
 - Updated tests. Thanks to [Siarhei Fiedartsou](https://github.com/SiarheiFedartsou) for updating.
 
+---
 
 # v1.3.6
 
@@ -201,12 +304,15 @@ Thanks to [matt](https://github.com/ythecombinator)
 - Removed **isVisible** property since it was causing many problems and not working correctly.
 - Added **parentViewController** property to return view's parent view controller.
 
+---
 
 # v1.3.5
 
 ### DateExtensions:
 
 Fixed a bug in DateExtensinos where year was not set correctly. Thanks to [songhailiang](https://github.com/songhailiang) you for reporting this bug.
+
+---
 
 # v1.3.4
 
@@ -225,10 +331,13 @@ Fixed a bug in DateExtensinos where year was not set correctly. Thanks to [songh
 
 Thanks to [Jonathan Bijos](https://github.com/Quaggie) & [zzjzz9266a](https://github.com/zzjzz9266a) for adding new extensions.
 
+---
 
 # v1.3.2
 
 Added [CollectionViewExtensions](https://github.com/omaralbeik/SwifterSwift/wiki/uicollectionview-extensions)
+
+---
 
 # v1.3.1
 
@@ -236,6 +345,8 @@ Added [CollectionViewExtensions](https://github.com/omaralbeik/SwifterSwift/wiki
 
 - removed duplicated contains method
 - use of reduce to remove duplicates (Thanks to [sairamkotha](https://github.com/sairamkotha))
+
+---
 
 # v1.3
 
@@ -254,6 +365,8 @@ Here are some changes:
 - New section explaining how to add new extensions in [Contributing Guidelines](https://github.com/omaralbeik/SwifterSwift/blob/master/CONTRIBUTING.md)
 - And finally: new logo
 
+---
+
 ## v1.2.2
 
 ### New Extensions:
@@ -266,6 +379,7 @@ Here are some changes:
 - **UIColorExtensions**:
 	- struct socialColors -> **struct social**
 
+---
 
 ## v1.2.1
 
@@ -349,6 +463,7 @@ Here are some changes:
 - **StringExtensions**:
 	 - var locale
 
+---
 
 ## v1.1
 
@@ -404,6 +519,7 @@ DateExtensions:
 - Fixed a bug in nearestFiveMinutes, nearestTenMinutes where date was always rounded always to next 5, 10 mins
 
 
+---
 
 ## v1.0.4
 
