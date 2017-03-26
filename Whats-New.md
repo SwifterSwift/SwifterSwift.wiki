@@ -49,7 +49,9 @@
 ### Testing
 This release has drastically increased test coverage: currently 88%.
 Areas affected are:
+
 **Foundation**
+
     - CharacterExtensions tests
     - StringExtensions tests
     - ArrayExtensions tests
@@ -60,7 +62,10 @@ Areas affected are:
     - FloatExtensions tests
     - CGFloatExtensions tests
     - CGPointExtensions tests
+
+
 **UIKit**
+
     - UIColorExtensions tests
     - UIAlertControllerExtensions tests
     - UIBarButtonItemExtensions tests
@@ -78,7 +83,10 @@ Areas affected are:
     - UITextFieldExtensions tests
     - UIViewExtensions tests
     - UIImageExtensions tests
+
+
 **Cocoa**
+
     - NSColorExtensions tests
     - NSViewExtensions tests
 
