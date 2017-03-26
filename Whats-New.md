@@ -1,6 +1,4 @@
-Version 1.6.3 write up 
-Open in new window  More actions
-### What's new in SwifterSwift Extensions?
+# v1.6.3
 - New **Character** extensions
     new * operator (repeat character n amount of times)
     added isLowercased & isUppercased extensions
