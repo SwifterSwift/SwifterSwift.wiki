@@ -1,6 +1,6 @@
-#Welcome to the SwifterSwift wiki!
+# Welcome to the SwifterSwift wiki!
 
-###For changes history please refer to [Whats New Section](whats-new)
-[Whats New in v1.6?](whats-new#v16)
+### For changes history please refer to [Whats New Section](https://github.com/SwifterSwift/SwifterSwift/wiki/whats-new)
+[Whats New in v1.6.3?](https://github.com/SwifterSwift/SwifterSwift/wiki/whats-new#v163)
 
-###For complete documentation and usage examples please refer to the [Docs repo](https://github.com/SwifterSwift/SwifterSwiftDocs)
+### For complete documentation and usage examples please refer to the [Docs repo](https://github.com/SwifterSwift/SwifterSwiftDocs)
