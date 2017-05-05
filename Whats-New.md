@@ -1,5 +1,74 @@
 # v1.6.4
 
+# v1.6.4
+- New **Array** extensions
+    - added `removeAll` passing an array of items.
+    - added `swap` and `safeSwap` extensions to swap to elements in an array.
+    - new `firstIndex` and `lastIndex` that return the (first or last) index where condition is true .
+    - new `indexes` extention that return indexes where condition is true .
+    - new `all` and `none` that checks if (all or none) of array elements matches condition.
+    - new `last` extension to find the last element that matches condition.
+    - new `reject` extension to filter elements that **not** matches condition.
+    - new `count` extension to count elements that matches condition.
+    - new `forEachReversed` extension to iterate over array in reverse order.
+    - new `accumulate` extension to reduces an array while returning each interim combination.
+    - new `forEach` with condition to a filtered interation over the array.
+    - new `keep` extention to keep all elements that in order are until the condition is false.
+    - new `take` extension that returns all elements that in order are until the condition is false.
+    - new `skip` extension that returns all elements that in order are after the condition is false.
+    - new `filtered:map` extension to perform a map and filter operation in just one iteration.
+- New **Character** extensions
+    - added isLetter & isWhiteSpace extensions
+    - new lowercased extension to lower case the character
+    - new uppercased extension to upper case the character
+- New **Date** extensions
+    - new `isInWeekday` extension to check if date is within a weekday period
+- New **Dictionary** extensions
+    - new `removeAll` extension to remove the values for all keys in a array.
+    - new + operator to merge to dictionaries in a new one and += to merge one dictionary into another.
+    - new - operator to get a new dictionary with the values for all keys in a array removed and -= to remove the values for all keys in a array. 
+- New **String** extensions
+    - new `matches` extension to check if string matches a regex pattern.
+- New **Locale** extensions
+    - new posix property extension to convenience create the "en_US_POSIX" locale.
+- New **CLLocation** extensions
+    - new `midLocation` to find the half-way point along a great circle path between relative to another point.
+    - new `bearing` to calculate the bearing relative another location. 
+### Improvements
+- Fixes on wrong access  levels for some extensions
+- Improve NSAttributedStringExtensions extensions
+- Fixes on implementations of some array extensions
+- Fixes on some UIButtonExtensions
+- Improvements on some Date extensions
+- Improvements on some methods signatures based on Swift 3 API guidelines
+- Improve code coverage.
+- Improvements on documentation headers     
+
+### Testing
+
+This release has drastically increased test coverage: currently 92% .
+Areas affected are:
+
+**Foundation**
+
+    - ArrayExtensions tests
+    - CharacterExtensions tests
+    - DateExtensions tests
+    - DictionaryExtensions tests
+    - StringExtensions tests
+    - LocaleExtensions tests
+
+**UIKit**
+
+    - UIColorExtensions tests
+    - UIButtonExtensions tests
+
+**Cocoa**
+
+    - CGSizeExtensions tests
+    - CGPointExtensions tests
+    - CLLocationExtensions tests
+
 ---
 
 
