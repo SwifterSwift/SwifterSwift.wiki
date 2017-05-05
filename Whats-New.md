@@ -1,6 +1,5 @@
 # v1.6.4
 
-# v1.6.4
 - New **Array** extensions
     - added `removeAll` passing an array of items.
     - added `swap` and `safeSwap` extensions to swap to elements in an array.
