@@ -1,3 +1,16 @@
+# Next Release
+- New **Array** extensions
+    - added `groupByKey` to group the elements of the array by key in a dictionary.
+
+- New **String** extensions
+    - added `isValidFileUrl` to check if a String is a valid file URL.
+
+- New **Data** extensions
+    - added `bytes` to return data as an array of bytes.
+
+### Improvements
+- `Array` extensions now have throwing signatures.
+
 # v1.6.4
 
 - New **Array** extensions
