@@ -13,6 +13,7 @@
 
 ### Improvements
 - `Array` extensions now have throwing signatures.
+- Fixes asynchronous `iOS`/`tvOS`/`watchOS` unit tests causing crashes
 
 # v1.6.4
 
