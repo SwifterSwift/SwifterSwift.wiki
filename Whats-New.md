@@ -8,6 +8,9 @@
 - New **Data** extensions
     - added `bytes` to return data as an array of bytes.
 
+- New **UITextField** extensions
+    - added 'addPaddingLeft` extension to add padding to a UITextField.
+
 ### Improvements
 - `Array` extensions now have throwing signatures.
 
