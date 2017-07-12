@@ -1,3 +1,0 @@
-# General
-
-- [Home](./home)
